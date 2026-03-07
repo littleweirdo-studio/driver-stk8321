@@ -1,0 +1,29 @@
+[package]
+name = "driver_stk8321"
+version = "0.1.0"
+edition = "2021"
+authors = ["Daniël <daniel@hi-squeaky-things.nl>"]
+description = "A Rust #no-std I2C driver for the STK8321 Digital Output 3-axis MEMS Accelerometer"
+license = "MIT"
+repository = "https://github.com/hi-squeaky-things/driver-stk8321"
+keywords = ["no-std", "i2c", "driver", "stk8321", "accelerometer", "embedded"]
+categories = ["embedded"]
+
+[dependencies]
+embedded-hal = { version = "1.0.0" }
+
+[dev-dependencies]
+esp-backtrace = { version = "0.18.1", features = ["panic-handler", "println", "esp32s3"] }
+esp-hal = { version = "1.0.0", features = ["esp32s3", "unstable"] }
+esp-println = { version = "0.16.1", features = ["esp32s3", "log-04"] }
+esp-rtos = { version = "0.2.0", features = ["embassy", "esp-alloc", "esp32s3", "log-04"] }
+esp-bootloader-esp-idf = { version = "0.4.0", features = ["esp32s3"] }
+embassy-executor = { version = "0.9.0", features = [] }
+embassy-time     = "0.5.0"
+embassy-sync = "0.7.2"
+esp-alloc        = "0.9.0"
+
+
+
+[profile.dev]
+opt-level = 1
