@@ -11,6 +11,7 @@ categories = ["embedded"]
 
 [dependencies]
 embedded-hal = { version = "1.0.0" }
+embedded-hal-async = { version = "1.0.0" }
 
 [dev-dependencies]
 esp-backtrace = { version = "0.18.1", features = ["panic-handler", "println", "esp32s3"] }
@@ -22,6 +23,10 @@ embassy-executor = { version = "0.9.0", features = [] }
 embassy-time     = "0.5.0"
 embassy-sync = "0.7.2"
 esp-alloc        = "0.9.0"
+embassy-embedded-hal = "0.5.0"
+embedded-hal-bus = "0.3.0"
+critical-section = "1.2.0"
+static_cell      = "2.1.1"
 
 
 
