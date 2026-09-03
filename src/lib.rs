@@ -71,7 +71,7 @@ impl<I2C: I2c> STK8321<I2C> {
         if (xout1 & 0x80) == 0 {
             return Ok(false); // No new data
         }
-        return Ok(true);
+        Ok(true)
     }
 
     pub async fn has_new_y(&mut self) -> Result<bool, I2C::Error> {
@@ -80,7 +80,7 @@ impl<I2C: I2c> STK8321<I2C> {
         if (yout1 & 0x80) == 0 {
             return Ok(false); // No new data
         }
-        return Ok(true);
+        Ok(true)
     }
 
     pub async fn has_new_z(&mut self) -> Result<bool, I2C::Error> {
@@ -89,7 +89,7 @@ impl<I2C: I2c> STK8321<I2C> {
         if (zout1 & 0x80) == 0 {
             return Ok(false); // No new data
         }
-        return Ok(true);
+        Ok(true)
     }
 
     pub async fn read_x(&mut self) -> Result<i16, I2C::Error> {
