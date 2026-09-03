@@ -53,7 +53,8 @@ impl<I2C: I2c> STK8321<I2C> {
     }
 
     pub async fn init(&mut self) -> Result<bool, I2C::Error> {
-        self.update_configuration(registers::BANDWIDTHSEL, bandwith::BW_62_5_HZ).await?;
+        self.update_configuration(registers::BANDWIDTHSEL, bandwith::BW_62_5_HZ)
+            .await?;
         Ok(true)
     }
 
@@ -154,7 +155,8 @@ impl<I2C: I2c> STK8321<I2C> {
     async fn read_configuration(&mut self, register: u8) -> Result<[u8; 1], I2C::Error> {
         let mut read_buffer: [u8; 1] = [0; 1];
         self.i2c
-            .write_read(self.address, &[register], &mut read_buffer).await?;
+            .write_read(self.address, &[register], &mut read_buffer)
+            .await?;
         Ok(read_buffer)
     }
 

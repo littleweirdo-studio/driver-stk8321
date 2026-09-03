@@ -6,7 +6,7 @@ authors = ["Daniël <daniel@hi-squeaky-things.nl>"]
 description = "A Rust #no-std I2C driver for the STK8321 Digital Output 3-axis MEMS Accelerometer"
 license = "MIT"
 repository = "https://github.com/hi-squeaky-things/driver-stk8321"
-keywords = ["no-std", "i2c", "driver", "stk8321", "accelerometer", "embedded"]
+keywords = ["no-std", "i2c", "driver", "stk8321", "accelerometer"]
 categories = ["embedded"]
 
 [dependencies]
