@@ -2,7 +2,6 @@
 #![doc = include_str!("../README.md")]
 
 use embedded_hal_async::i2c::I2c;
-use registers::*;
 
 /// Default 7-bit I2C address for the STK8321 (SA0 low).
 pub const STK8321_I2C_ADDR: u8 = 0x0F;
